@@ -2663,7 +2663,7 @@ def create_app():
              
         
 
-        with gr.Tabs(visible=False) as tabs:
+        with gr.Tabs(visible=True) as tabs:
             with gr.TabItem("Select", id=0):
                 with gr.Row(visible=True) as row_select:
                     with gr.Column(scale=4):
